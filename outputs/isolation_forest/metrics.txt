@@ -1,0 +1,27 @@
+Isolation Forest - IEC-104 Anomaly Detection
+==================================================
+
+Training samples (normal only): 400
+Test samples: 2028 (normal: 169, attack: 1859)
+Features: 89
+
+Hyperparameters: {'n_estimators': 200, 'contamination': 0.01, 'max_samples': 'auto', 'random_state': 42, 'n_jobs': -1}
+
+Confusion Matrix:
+  TN=168  FP=1
+  FN=0  TP=1859
+
+Precision: 0.9995
+Recall:    1.0000
+F1 Score:  0.9997
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Normal       1.00      0.99      1.00       169
+      Attack       1.00      1.00      1.00      1859
+
+    accuracy                           1.00      2028
+   macro avg       1.00      1.00      1.00      2028
+weighted avg       1.00      1.00      1.00      2028
+

@@ -1,0 +1,90 @@
+rank,feature,importance
+1,bw total IEC104_U_Message packets,0.132910
+2,flow total IEC104_U_Message packets,0.107141
+3,flow IAT max,0.067487
+4,fw IAT std,0.064778
+5,fw_subflow_bytes,0.053489
+6,flow idle time max,0.051677
+7,fw total IEC104_U_Message packets,0.045894
+8,flow idle time std,0.040822
+9,flow idle time variance,0.037949
+10,fw_subflow_packets,0.037035
+11,flow total IEC104_S_Message packets,0.036209
+12,flow ACK flag count,0.034858
+13,flow PSH flag count,0.028467
+14,bw_subflow_packets,0.027908
+15,bw iec104 packts/s,0.026796
+16,total bw packets,0.024802
+17,bw IAT tot,0.021235
+18,total flow packets,0.020051
+19,bw PSH flag amount,0.011640
+20,total fw packets,0.011595
+21,fw iAT tot,0.010098
+22,fw IAT min,0.009136
+23,bw iec104 bytes/s,0.008862
+24,flow down/up ratio,0.008683
+25,fw PSH flag amount,0.008003
+26,flow IAT mean,0.006355
+27,flow iec104 bytes/s,0.005934
+28,bw IAT std,0.005002
+29,flow active time max,0.004893
+30,flow iec104 packts/s,0.004463
+31,fw packets APDU total length,0.004308
+32,flow packets APDU total length,0.004100
+33,flow packet APDU length mean,0.004036
+34,fw packet APDU length std,0.003000
+35,bw packets APDU total length,0.002945
+36,flow IAT min,0.002823
+37,flow active time mean,0.002592
+38,bw IAT mean,0.002020
+39,bw TCP total header length,0.001845
+40,fw IAT max,0.001831
+41,init bw window bytes,0.001634
+42,flow active time std,0.001622
+43,bw_subflow_bytes,0.001524
+44,fw IAT mean,0.001472
+45,bw IAT max,0.001308
+46,flow active time variance,0.001174
+47,bw packet APDU length max,0.000988
+48,flow IAT std,0.000955
+49,fw TCP total header length,0.000748
+50,init fw window bytes,0.000712
+51,bw packet APDU length min,0.000514
+52,flow idle time min,0.000454
+53,fw iec104 bytes/s,0.000361
+54,flow total IEC104_I_Message_SingleIOA packets,0.000348
+55,bw IAT min,0.000311
+56,fw iec104 packts/s,0.000311
+57,flow packet APDU length std,0.000263
+58,flow duration,0.000220
+59,flow idle time mean,0.000209
+60,flow IAT tot,0.000205
+61,flow packet APDU length var,0.000154
+62,bw packet APDU length var,0.000127
+63,flow active time min,0.000110
+64,bw avg bulk rate,0.000098
+65,fw packet APDU length mean,0.000081
+66,type_id_process_information_in_monitor_direction,0.000080
+67,cot=3,0.000073
+68,type_id_process_information_in_control_direction,0.000050
+69,cot=7,0.000048
+70,bw total IEC104_S_Message packets,0.000048
+71,fw packet APDU length max,0.000046
+72,fw total IEC104_I_Message_SingleIOA packets,0.000029
+73,bw packet APDU length std,0.000023
+74,flow packet APDU length max,0.000008
+75,cot=6,0.000004
+76,fw avg packets/bulk,0.000004
+77,bw total IEC104_I_Message_SingleIOA packets,0.000003
+78,fw avg bytes/bulk,0.000002
+79,bw packet APDU length mean,0.000001
+80,bw avg packets/bulk,0.000000
+81,type_id_system_information_in_control_direction,0.000000
+82,fw packet APDU length min,0.000000
+83,bw avg bytes/bulk,0.000000
+84,cot=20,0.000000
+85,fw packet APDU length var,0.000000
+86,cot=1,0.000000
+87,cot=10,0.000000
+88,fw total IEC104_S_Message packets,0.000000
+89,fw avg bulk rate,0.000000
